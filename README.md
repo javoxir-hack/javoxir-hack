@@ -51,7 +51,7 @@
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=javoxir-hack&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak">
+
 </p>
 
 ---
